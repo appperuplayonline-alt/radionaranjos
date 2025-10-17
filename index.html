@@ -982,7 +982,7 @@ const playBtn = document.getElementById('playBtn');
 
 async function actualizarMetadata() {
     try {
-        const res = await fetch("https://streaming.hostpannel.lat:2020/json/stream/8154");
+        const res = await fetch("");
         const data = await res.json();
 
         let cancion = "";
@@ -1702,7 +1702,7 @@ if ('serviceWorker' in navigator) {
 async function actualizarMetadata() {
   try {
     // Obtener información de la canción
-    const infoRes = await fetch("https://streaming.hostpannel.lat:2020/AudioPlayer/8154/playerInfo?nocache=" + Date.now());
+    const infoRes = await fetch("" + Date.now());
     const infoData = await infoRes.json();
 
     if (infoData.nowplaying) {
